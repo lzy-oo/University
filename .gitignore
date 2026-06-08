@@ -1,0 +1,44 @@
+# --- 环境与密钥（切勿提交）---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- 前端 ---
+org_frontend/node_modules/
+org_frontend/dist/
+org_frontend/dist-ssr/
+org_frontend/*.local
+org_frontend/.pnpm-store/
+*.tsbuildinfo
+
+# --- 包管理缓存（任意目录）---
+**/.pnpm-store/
+
+# --- 后端 ---
+org_backend/.venv/
+org_backend/**/__pycache__/
+org_backend/**/*.py[cod]
+org_backend/**/*.egg-info/
+org_backend/.pytest_cache/
+org_backend/media/
+org_backend/staticfiles/
+
+# --- 数据库与日志 ---
+*.sql
+*.sqlite3
+*.log
+logs/
+
+# --- 编辑器 / 系统 ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.sw?
+
+# --- Cursor / 本地资产（可选）---
+.cursor/

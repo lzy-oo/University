@@ -1,0 +1,525 @@
+// 深色主题：配合 element-plus/theme-chalk/dark/css-vars.css（html.dark）
+html.dark {
+  color-scheme: dark;
+
+  --pro-layout-bg: var(--el-bg-color-page);
+
+  --app-bg-page: var(--el-bg-color-page);
+  --app-bg: var(--el-bg-color);
+  --app-surface: var(--el-bg-color-overlay);
+  --app-border: var(--el-border-color);
+  --app-text: var(--el-text-color-primary);
+  --app-text-secondary: var(--el-text-color-regular);
+  --app-text-muted: var(--el-text-color-secondary);
+
+  body {
+    background-color: var(--app-bg-page);
+    color: var(--app-text);
+  }
+
+  #app {
+    background: var(--app-bg-page);
+  }
+
+  .app-main,
+  .pro-page-content {
+    background: var(--pro-layout-bg) !important;
+  }
+
+  .app-main--dashboard.pro-page-content {
+    background: var(--pro-layout-bg) !important;
+  }
+
+  .pro-layout-header {
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45) !important;
+
+    .collapse-btn {
+      background: var(--el-fill-color) !important;
+      color: var(--app-text-secondary) !important;
+    }
+
+    :deep(.el-breadcrumb__inner),
+    :deep(.el-breadcrumb__separator) {
+      color: var(--app-text-muted) !important;
+    }
+
+    :deep(.el-breadcrumb__item:last-child .el-breadcrumb__inner) {
+      color: var(--el-color-primary-light-3) !important;
+    }
+  }
+
+  // 深色模式恢复深色侧栏
+  .pro-sidebar {
+    background: #141414 !important;
+    border-right-color: #303030 !important;
+
+    .logo {
+      background: #141414 !important;
+      border-bottom-color: #303030 !important;
+    }
+
+    .logo-title {
+      color: #e8e8e8 !important;
+    }
+
+    .logo-sub {
+      color: #8c8c8c !important;
+    }
+
+    :deep(.sidebar-menu) {
+      --el-menu-text-color: #ffffff;
+      --el-menu-hover-text-color: #ffffff;
+      --el-menu-hover-bg-color: #1f1f1f;
+      --el-menu-active-color: #69b1ff;
+      --el-menu-bg-color: transparent;
+
+      .el-menu-item,
+      .el-sub-menu__title {
+        color: rgba(255, 255, 255, 0.88) !important;
+
+        .el-icon {
+          color: rgba(255, 255, 255, 0.88) !important;
+        }
+
+        span {
+          color: inherit !important;
+        }
+      }
+
+      .el-menu-item:hover,
+      .el-sub-menu__title:hover {
+        color: #ffffff !important;
+        background: #1f1f1f !important;
+
+        .el-icon {
+          color: #ffffff !important;
+        }
+      }
+
+      .el-menu-item.is-active {
+        background: rgba(22, 119, 255, 0.2) !important;
+        color: #69b1ff !important;
+
+        .el-icon {
+          color: #69b1ff !important;
+        }
+      }
+
+      .el-sub-menu.is-active > .el-sub-menu__title {
+        color: #69b1ff !important;
+
+        .el-icon {
+          color: #69b1ff !important;
+        }
+      }
+
+      .el-sub-menu .el-menu-item {
+        color: rgba(255, 255, 255, 0.82) !important;
+      }
+    }
+  }
+
+  // 列表页卡片与分区（覆盖 pro-layout.scss 浅色 !important）
+  .page-container {
+    > .el-card,
+    > .el-card.header-card {
+      background: var(--app-surface) !important;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.35) !important;
+    }
+
+    .page-header {
+      background: linear-gradient(105deg, #1a2f4a 0%, #1e3a5f 55%, #243b55 100%) !important;
+    }
+
+    .stat-row {
+      background: var(--app-surface) !important;
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+
+    .user-scope-alert,
+    .dept-scope-alert,
+    .log-scope-alert {
+      margin: 16px 24px 0;
+    }
+
+    .pagination {
+      background: var(--app-surface) !important;
+      border-top: 1px solid var(--app-border);
+    }
+
+    .mini-stat {
+      background: var(--el-fill-color-light) !important;
+      box-shadow: none !important;
+      border: 1px solid var(--app-border) !important;
+
+      &:hover {
+        border-color: var(--el-color-primary-light-5) !important;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25) !important;
+        transform: none;
+      }
+
+      .mini-stat-icon {
+        background: var(--el-fill-color) !important;
+        color: var(--el-color-primary-light-3) !important;
+
+        &.ok {
+          color: var(--el-color-success-light-3) !important;
+        }
+
+        &.warn {
+          color: var(--el-color-warning-light-3) !important;
+        }
+      }
+
+      .mini-value {
+        background: none !important;
+        -webkit-text-fill-color: unset !important;
+        background-clip: unset !important;
+        color: var(--el-color-primary-light-3) !important;
+      }
+
+      &.ok .mini-value {
+        color: var(--el-color-success-light-3) !important;
+      }
+
+      &.warn .mini-value {
+        color: var(--el-color-warning-light-3) !important;
+      }
+    }
+
+    .toolbar {
+      margin-left: 24px;
+      margin-right: 24px;
+      background: var(--el-fill-color-light) !important;
+      border: 1px solid var(--app-border) !important;
+      border-style: solid !important;
+    }
+
+    :deep(.data-table) {
+      border-color: var(--app-border) !important;
+      box-shadow: none !important;
+
+      th.el-table__cell {
+        background: var(--el-fill-color) !important;
+        color: var(--app-text) !important;
+      }
+    }
+  }
+
+  .pro-tags-view {
+    background: var(--app-surface) !important;
+    box-shadow: none !important;
+  }
+
+  .app-main--dashboard {
+    background: var(--app-bg-page) !important;
+  }
+
+  // 顶栏
+  .navbar {
+    background: var(--app-surface) !important;
+    border-bottom-color: var(--app-border) !important;
+
+    .user-info:hover {
+      background: var(--el-fill-color) !important;
+    }
+
+    .username {
+      color: var(--app-text) !important;
+    }
+
+    .user-role {
+      color: var(--app-text-muted) !important;
+    }
+
+    .nav-icon-btn,
+    .notify-btn {
+      background: var(--el-fill-color) !important;
+      border-color: var(--app-border) !important;
+      color: var(--app-text-secondary) !important;
+      &:hover {
+        border-color: var(--el-color-primary) !important;
+        color: var(--el-color-primary) !important;
+      }
+    }
+  }
+
+  // 标签页
+  .tags-view {
+    background: var(--app-surface) !important;
+    border-bottom-color: var(--app-border) !important;
+
+    .tag-item {
+      background: var(--el-fill-color) !important;
+      border-color: var(--app-border) !important;
+      color: var(--app-text-secondary) !important;
+
+      .tag-dot {
+        background: var(--el-border-color-darker) !important;
+      }
+
+      &:hover {
+        border-color: var(--el-color-primary-light-5) !important;
+        color: var(--el-color-primary) !important;
+      }
+
+      &.active {
+        background: var(--app-surface) !important;
+        border-color: var(--el-color-primary) !important;
+        border-bottom-color: var(--app-surface) !important;
+        color: var(--el-color-primary-light-3) !important;
+
+        .tag-dot {
+          background: var(--el-color-primary) !important;
+        }
+      }
+    }
+  }
+
+  .dept-layout {
+    background: var(--app-surface) !important;
+    border-color: var(--app-border) !important;
+  }
+
+  // 列表页文字与标签
+  .page-container {
+    .page-title {
+      color: #fff !important;
+    }
+
+    .page-desc {
+      color: rgba(255, 255, 255, 0.82) !important;
+    }
+
+    .mini-stat .mini-label {
+      color: var(--app-text-muted) !important;
+    }
+
+    .assoc-chips .chip {
+      background: var(--el-fill-color) !important;
+      color: var(--app-text-secondary) !important;
+    }
+
+    .assoc-chips .chip-user {
+      background: rgba(22, 119, 255, 0.18) !important;
+      color: var(--el-color-primary-light-3) !important;
+    }
+
+    .assoc-chips .chip-menu {
+      background: rgba(82, 196, 26, 0.15) !important;
+      color: var(--el-color-success-light-3) !important;
+    }
+
+    .assoc-chips .chip-perm {
+      background: rgba(250, 173, 20, 0.15) !important;
+      color: var(--el-color-warning-light-3) !important;
+    }
+  }
+
+  // 仪表盘
+  .dashboard-page {
+    .dash-header,
+    .stat-card,
+    .dash-panel,
+    .node-tile {
+      background: var(--app-surface) !important;
+      border-color: var(--app-border) !important;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2) !important;
+    }
+
+    .dash-title {
+      color: var(--app-text) !important;
+    }
+
+    .dash-desc,
+    .stat-label,
+    .panel-hint,
+    .node-sub {
+      color: var(--app-text-muted) !important;
+    }
+
+    .dash-panel-head {
+      color: rgba(255, 255, 255, 0.88) !important;
+    }
+
+    .stat-value,
+    .node-label,
+    .log-title,
+    .status-val {
+      color: var(--app-text) !important;
+    }
+
+    .status-name,
+    .log-meta {
+      color: rgba(255, 255, 255, 0.65) !important;
+    }
+
+    .resource-block .resource-row {
+      color: rgba(255, 255, 255, 0.65) !important;
+
+      span:last-child {
+        color: rgba(255, 255, 255, 0.88) !important;
+      }
+    }
+
+    .status-list li {
+      border-bottom-color: var(--app-border) !important;
+    }
+
+    .log-item:hover {
+      background: var(--el-fill-color) !important;
+    }
+
+    .btn-refresh {
+      background: var(--el-fill-color) !important;
+      border-color: var(--app-border) !important;
+      color: var(--app-text) !important;
+    }
+
+    .qa-dept {
+      background: var(--el-fill-color) !important;
+      border-color: var(--app-border) !important;
+      color: var(--app-text) !important;
+    }
+
+    .period-tabs .el-radio-button__inner {
+      background: var(--el-fill-color) !important;
+      border-color: var(--app-border) !important;
+      color: var(--app-text-muted) !important;
+    }
+  }
+
+  // 个人中心
+  .profile-page {
+    .page-title {
+      color: var(--app-text) !important;
+    }
+
+    .page-desc,
+    .info-label,
+    .pref-row,
+    .security-desc,
+    .pref-subtitle {
+      color: var(--app-text-muted) !important;
+    }
+
+    .info-value,
+    .security-title,
+    .card-title,
+    .hero-name {
+      color: var(--app-text) !important;
+    }
+
+    .profile-card :deep(.el-card__header) {
+      border-bottom-color: var(--app-border) !important;
+    }
+
+    .security-item:hover {
+      background: var(--el-fill-color) !important;
+    }
+  }
+
+  // 通知下拉
+  .notify-head {
+    border-bottom-color: var(--app-border) !important;
+    color: var(--app-text) !important;
+  }
+
+  .notify-item {
+    &.unread {
+      background: var(--el-color-primary-light-9) !important;
+    }
+    &:hover {
+      background: var(--el-fill-color) !important;
+    }
+  }
+
+  .notify-title {
+    color: var(--app-text) !important;
+  }
+
+  .notify-content,
+  .notify-time {
+    color: var(--app-text-muted) !important;
+  }
+
+  // Element 全局组件
+  .el-card {
+    --el-card-bg-color: var(--app-surface);
+    border-color: var(--app-border) !important;
+    background: var(--app-surface) !important;
+  }
+
+  .el-card__header {
+    border-bottom-color: var(--app-border) !important;
+    color: var(--app-text) !important;
+  }
+
+  .el-table {
+    --el-table-bg-color: var(--app-surface);
+    --el-table-tr-bg-color: var(--app-surface);
+    --el-table-header-bg-color: var(--el-fill-color);
+    --el-table-row-hover-bg-color: var(--el-fill-color-light);
+    --el-table-border-color: var(--app-border);
+    --el-table-text-color: var(--app-text-secondary);
+    --el-table-header-text-color: var(--app-text);
+
+    .el-table__body tr:hover > td.el-table__cell {
+      background-color: var(--el-fill-color-light) !important;
+    }
+  }
+
+  .el-input__wrapper,
+  .el-select__wrapper,
+  .el-textarea__inner {
+    background-color: var(--el-fill-color-blank) !important;
+    box-shadow: 0 0 0 1px var(--app-border) inset !important;
+  }
+
+  .el-dialog,
+  .el-drawer {
+    --el-dialog-bg-color: var(--app-surface);
+    --el-drawer-bg-color: var(--app-surface);
+  }
+
+  .el-alert {
+    --el-alert-bg-color: var(--el-fill-color-light);
+  }
+
+  .el-pagination {
+    --el-pagination-bg-color: transparent;
+    --el-pagination-text-color: var(--app-text-secondary);
+    --el-pagination-button-color: var(--app-text-secondary);
+    --el-pagination-button-bg-color: var(--el-fill-color);
+    --el-pagination-button-disabled-bg-color: var(--el-fill-color);
+    --el-pagination-hover-color: var(--el-color-primary);
+
+    .el-pagination__total,
+    .el-pagination__jump,
+    .el-select .el-input__inner {
+      color: var(--app-text-secondary) !important;
+    }
+
+    .btn-prev,
+    .btn-next,
+    .el-pager li {
+      background: var(--el-fill-color) !important;
+      color: var(--app-text-secondary) !important;
+    }
+
+    .el-pager li.is-active {
+      background: var(--el-color-primary) !important;
+      color: #fff !important;
+    }
+  }
+
+  .el-button--primary {
+    box-shadow: 0 2px 8px rgba(22, 119, 255, 0.25) !important;
+  }
+}
+
+// 兼容 data-color-mode 属性（与 html.dark 同步）
+html[data-color-mode='dark']:not(.dark) {
+  color-scheme: dark;
+}

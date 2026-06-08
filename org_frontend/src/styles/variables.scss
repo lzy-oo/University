@@ -1,0 +1,43 @@
+// 企业级设计令牌
+$primary-color: #1677ff;
+$primary-hover: #4096ff;
+$primary-active: #0958d9;
+
+$success-color: #52c41a;
+$warning-color: #faad14;
+$danger-color: #ff4d4f;
+$info-color: #8c8c8c;
+
+$sidebar-width: 220px;
+$sidebar-collapsed-width: 64px;
+$navbar-height: 56px;
+$tags-view-height: 44px;
+
+// Pro 浅色侧栏（与 Ant Design Pro 默认亮色导航一致）
+$sidebar-bg: #ffffff;
+$sidebar-bg-hover: #f5f5f5;
+$sidebar-text: rgba(0, 0, 0, 0.65);
+$sidebar-text-active: #1677ff;
+$sidebar-active-bg: #e6f4ff;
+$sidebar-border: #f0f0f0;
+
+$bg-color: #f0f2f5;
+$bg-elevated: #ffffff;
+$border-color: #f0f0f0;
+$border-strong: #d9d9d9;
+
+$text-primary: #262626;
+$text-secondary: #595959;
+$text-tertiary: #8c8c8c;
+
+$radius-sm: 6px;
+$radius-md: 8px;
+$radius-lg: 12px;
+
+$shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.03), 0 1px 6px -1px rgba(0, 0, 0, 0.02);
+$shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+$shadow-card: 0 1px 2px 0 rgba(0, 0, 0, 0.03), 0 2px 8px 0 rgba(0, 0, 0, 0.04);
+$shadow-header: 0 1px 4px rgba(0, 21, 41, 0.08);
+
+$font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC',
+  'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Helvetica, Arial, sans-serif;

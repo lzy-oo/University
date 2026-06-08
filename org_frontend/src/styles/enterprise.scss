@@ -1,0 +1,100 @@
+@use './variables.scss' as *;
+
+// Element Plus 企业主题变量
+:root {
+  --el-color-primary: #{$primary-color};
+  --el-color-primary-light-3: #69b1ff;
+  --el-color-primary-light-5: #91caff;
+  --el-color-primary-light-7: #bae0ff;
+  --el-color-primary-light-8: #d6e4ff;
+  --el-color-primary-light-9: #e6f4ff;
+  --el-color-primary-dark-2: #{$primary-active};
+
+  --el-color-success: #{$success-color};
+  --el-color-warning: #{$warning-color};
+  --el-color-danger: #{$danger-color};
+  --el-color-info: #{$info-color};
+
+  --el-border-radius-base: #{$radius-sm};
+  --el-border-radius-small: 4px;
+  --el-font-family: #{$font-family};
+
+  --app-sidebar-width: #{$sidebar-width};
+  --app-navbar-height: #{$navbar-height};
+  --app-bg: #{$bg-color};
+  --app-text: #{$text-primary};
+}
+
+// 全局卡片与表格
+.el-card {
+  border: 1px solid $border-color;
+  border-radius: $radius-md;
+  box-shadow: $shadow-card;
+
+  &.is-never-shadow {
+    box-shadow: $shadow-card;
+  }
+}
+
+.el-card__header {
+  font-weight: 600;
+  color: $text-primary;
+  border-bottom: 1px solid $border-color;
+  padding: 14px 20px;
+}
+
+.el-card__body {
+  padding: 16px 20px;
+}
+
+.el-table {
+  --el-table-header-bg-color: #fafafa;
+  --el-table-header-text-color: #{$text-secondary};
+  --el-table-row-hover-bg-color: #f5f9ff;
+  --el-table-border-color: #{$border-color};
+  font-size: 14px;
+
+  th.el-table__cell {
+    font-weight: 600;
+    font-size: 14px;
+  }
+
+  .el-table__body tr:hover > td.el-table__cell {
+    background-color: #f5f9ff;
+  }
+}
+
+.el-button--primary {
+  --el-button-bg-color: #{$primary-color};
+  --el-button-border-color: #{$primary-color};
+  --el-button-hover-bg-color: #{$primary-hover};
+  --el-button-hover-border-color: #{$primary-hover};
+  --el-button-active-bg-color: #{$primary-active};
+  --el-button-active-border-color: #{$primary-active};
+}
+
+.el-dialog {
+  border-radius: $radius-lg;
+  overflow: hidden;
+}
+
+.el-drawer__header {
+  margin-bottom: 0;
+  padding-bottom: 16px;
+  border-bottom: 1px solid $border-color;
+}
+
+.el-input__wrapper,
+.el-select__wrapper {
+  border-radius: $radius-sm;
+}
+
+.el-pagination {
+  --el-pagination-button-bg-color: #{$bg-elevated};
+}
+
+.page-container > .el-card {
+  .el-card__body {
+    padding: 20px 24px 24px;
+  }
+}

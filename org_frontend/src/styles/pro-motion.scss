@@ -1,0 +1,53 @@
+// 微动效（Pro 精致感）
+@use './variables.scss' as *;
+
+.pro-page-content > * {
+  animation: pro-page-in 0.35s ease-out;
+}
+
+@keyframes pro-page-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-container .stat-row .el-col .mini-stat {
+  animation: pro-stat-in 0.4s ease-out backwards;
+}
+
+@for $i from 1 through 6 {
+  .page-container .stat-row .el-col:nth-child(#{$i}) .mini-stat {
+    animation-delay: #{$i * 0.06}s;
+  }
+}
+
+@keyframes pro-stat-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.slide-fade-enter-active {
+  transition: opacity 0.28s ease, transform 0.28s ease;
+}
+.slide-fade-leave-active {
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+.slide-fade-enter-from {
+  opacity: 0;
+  transform: translateY(10px);
+}
+.slide-fade-leave-to {
+  opacity: 0;
+  transform: translateY(-6px);
+}

@@ -1,0 +1,113 @@
+@use './variables.scss' as *;
+
+.page-container {
+  // 页头留白与蓝底样式由 pro-layout.scss 统一，此处勿写 padding:0 以免字贴边
+  .page-header {
+    margin-bottom: 0;
+
+    .page-title {
+      margin: 0;
+      line-height: 1.3;
+    }
+
+    .page-desc {
+      margin: 0;
+      line-height: 1.5;
+    }
+  }
+
+  .toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+    padding: 16px 20px;
+    background: $bg-elevated;
+    border: 1px solid $border-color;
+    border-radius: $radius-md;
+    flex-wrap: wrap;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+
+    .toolbar-filters {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      flex-shrink: 0;
+      margin-left: auto;
+    }
+
+    .filter-input {
+      width: 240px;
+      max-width: 100%;
+    }
+
+    .filter-select {
+      width: 112px;
+    }
+  }
+
+  .assoc-chips {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    justify-content: center;
+
+    .chip {
+      display: inline-block;
+      font-size: 12px;
+      line-height: 20px;
+      padding: 0 8px;
+      border-radius: 4px;
+      background: #f5f5f5;
+      color: $text-secondary;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .chip-user {
+      background: #e6f4ff;
+      color: #1677ff;
+    }
+
+    .chip-menu {
+      background: #f6ffed;
+      color: #52c41a;
+    }
+
+    .chip-perm {
+      background: #fff7e6;
+      color: #faad14;
+    }
+  }
+
+  :deep(.data-table) {
+    .el-table__cell {
+      padding: 10px 0;
+    }
+
+    .cell {
+      line-height: 1.5;
+    }
+  }
+
+  .pagination {
+    margin-top: 16px;
+    justify-content: flex-end;
+  }
+
+  .stat-row {
+    margin-bottom: 16px;
+  }
+
+  // mini-stat 视觉由 pro-layout.scss 统一
+}
